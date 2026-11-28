@@ -1,110 +1,110 @@
 [
   {
-    "week": 46,
-    "weekTitle": "Week of November 23-27, 2026",
+    "week": 47,
+    "weekTitle": "Week of November 30-December 4, 2026",
     "days": [
       {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "events": [
           {
             "id": "1",
-            "name": "Eurozone Services PMI",
-            "description": "Flash survey of Eurozone services activity; the bloc's largest sector and a key input for ECB policy.",
+            "name": "China NBS Manufacturing PMI",
+            "description": "Official survey of Chinese factory activity; a key gauge of the world's second-largest economy and global demand.",
             "actual": "",
-            "consensus": "51.1",
-            "previous": "51.4"
+            "consensus": "49.4",
+            "previous": "49.3"
           },
           {
             "id": "2",
-            "name": "UK Services PMI",
-            "description": "Flash survey of UK services-sector activity; an early read on growth momentum for the BoE.",
+            "name": "Germany CPI (Y-o-Y)",
+            "description": "Preliminary German consumer inflation; a strong lead for the Eurozone flash HICP ahead of the ECB meeting.",
             "actual": "",
-            "consensus": "52.5",
-            "previous": "52.8"
+            "consensus": "",
+            "previous": "2.8%"
           }
         ]
       },
       {
-        "date": "2026-11-24",
+        "date": "2026-12-01",
         "events": [
           {
             "id": "3",
-            "name": "US CB Consumer Confidence",
-            "description": "Conference Board gauge of US household sentiment; signals consumer spending appetite heading into the holidays.",
+            "name": "Eurozone CPI (Y-o-Y)",
+            "description": "Flash estimate of Eurozone consumer inflation; the final major price reading before the ECB's December decision.",
             "actual": "",
-            "consensus": "92.1",
-            "previous": "91.7"
+            "consensus": "3.9%",
+            "previous": "4.0%"
           },
           {
             "id": "4",
-            "name": "Germany Ifo Business Climate",
-            "description": "Survey of German business sentiment; a leading indicator for Europe's largest economy and Eurozone growth.",
+            "name": "US ISM Manufacturing PMI",
+            "description": "Survey of US factory purchasing managers; tracks manufacturing momentum, orders and price pressures for the Fed.",
             "actual": "",
-            "consensus": "",
-            "previous": "90.2"
+            "consensus": "55.1",
+            "previous": "55.5"
           }
         ]
       },
       {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "events": [
           {
             "id": "5",
-            "name": "US GDP (Q-o-Q)",
-            "description": "Second estimate of Q3 US economic growth (annualised); a key read on economic strength ahead of the Fed.",
+            "name": "Australia GDP (Q-o-Q)",
+            "description": "Quarterly change in Australian economic output; shapes RBA policy expectations and the outlook for the Aussie dollar.",
             "actual": "",
-            "consensus": "3.5%",
-            "previous": "3.4%"
+            "consensus": "0.3%",
+            "previous": "0.4%"
           },
           {
             "id": "6",
-            "name": "US Initial Jobless Claims",
-            "description": "Weekly count of new US unemployment filings, released early for Thanksgiving; a timely labour-market gauge.",
+            "name": "US ADP Nonfarm Employment Change",
+            "description": "ADP estimate of US private-sector hiring; an early read on labour conditions ahead of Friday's NFP report.",
             "actual": "",
             "consensus": "",
-            "previous": "203K"
+            "previous": "86K"
           }
         ]
       },
       {
-        "date": "2026-11-26",
+        "date": "2026-12-03",
         "events": [
           {
             "id": "7",
-            "name": "Japan Tokyo Core CPI (Y-o-Y)",
-            "description": "Tokyo consumer prices excluding fresh food; a leading indicator of national inflation and BoJ policy.",
+            "name": "US Initial Jobless Claims",
+            "description": "Weekly count of new US unemployment benefit filings; a timely, high-frequency signal of labour market health.",
             "actual": "",
             "consensus": "",
-            "previous": "2.6%"
+            "previous": "189K"
           },
           {
             "id": "8",
-            "name": "ECB Monetary Policy Meeting Accounts",
-            "description": "Minutes of the ECB's October meeting; reveal policymakers' views on inflation risks and future rate moves.",
+            "name": "UK Services PMI",
+            "description": "Final survey of UK services-sector activity; the dominant part of the economy and a key BoE input.",
             "actual": "",
-            "consensus": "",
-            "previous": ""
+            "consensus": "52.0",
+            "previous": "52.0"
           }
         ]
       },
       {
-        "date": "2026-11-27",
+        "date": "2026-12-04",
         "events": [
           {
             "id": "9",
-            "name": "China Industrial Profits (Y-o-Y)",
-            "description": "Annual change in profits at major Chinese industrial firms; a gauge of corporate health and demand.",
+            "name": "US Nonfarm Payrolls (NFP)",
+            "description": "Monthly change in US non-farm employment; the most market-moving labour report ahead of the Fed's December meeting.",
             "actual": "",
-            "consensus": "",
-            "previous": "14.4%"
+            "consensus": "90K",
+            "previous": "165K"
           },
           {
             "id": "10",
-            "name": "France CPI (Y-o-Y)",
-            "description": "Preliminary annual change in French consumer prices; an early signal for Eurozone inflation and ECB policy.",
+            "name": "Canada Employment Change",
+            "description": "Monthly change in Canadian employment from the Labour Force Survey; a key driver of BoC policy expectations.",
             "actual": "",
             "consensus": "",
-            "previous": "3.4%"
+            "previous": "-4.7K"
           }
         ]
       }
