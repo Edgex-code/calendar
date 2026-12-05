@@ -1,110 +1,110 @@
 [
   {
-    "week": 46,
-    "weekTitle": "Week of November 23-27, 2026",
+    "week": 48,
+    "weekTitle": "Week of December 7-11, 2026",
     "days": [
       {
-        "date": "2026-11-23",
+        "date": "2026-12-07",
         "events": [
           {
             "id": "1",
-            "name": "Eurozone Services PMI",
-            "description": "Flash survey of Eurozone services activity; the bloc's largest sector and a key input for ECB policy.",
+            "name": "Eurozone GDP (Q-o-Q)",
+            "description": "Revised Q3 estimate of Eurozone economic growth; a core input for the ECB's December policy outlook.",
             "actual": "",
-            "consensus": "51.1",
-            "previous": "51.4"
+            "consensus": "0.4%",
+            "previous": "0.4%"
           },
           {
             "id": "2",
-            "name": "UK Services PMI",
-            "description": "Flash survey of UK services-sector activity; an early read on growth momentum for the BoE.",
+            "name": "Germany Factory Orders (M-o-M)",
+            "description": "Tracks new orders received by German manufacturers; a leading signal for Europe's largest industrial economy.",
             "actual": "",
-            "consensus": "52.5",
-            "previous": "52.8"
+            "consensus": "1.1%",
+            "previous": "4.4%"
           }
         ]
       },
       {
-        "date": "2026-11-24",
+        "date": "2026-12-08",
         "events": [
           {
             "id": "3",
-            "name": "US CB Consumer Confidence",
-            "description": "Conference Board gauge of US household sentiment; signals consumer spending appetite heading into the holidays.",
+            "name": "Japan GDP (Q-o-Q)",
+            "description": "Revised Q3 estimate of Japan's economic output; shapes expectations for the BoJ's December policy meeting.",
             "actual": "",
-            "consensus": "92.1",
-            "previous": "91.7"
+            "consensus": "",
+            "previous": "0.0%"
           },
           {
             "id": "4",
-            "name": "Germany Ifo Business Climate",
-            "description": "Survey of German business sentiment; a leading indicator for Europe's largest economy and Eurozone growth.",
+            "name": "China Trade Balance",
+            "description": "Difference between China's exports and imports; a key gauge of global demand and Chinese growth momentum.",
             "actual": "",
             "consensus": "",
-            "previous": "90.2"
+            "previous": "$105.28B"
           }
         ]
       },
       {
-        "date": "2026-11-25",
+        "date": "2026-12-09",
         "events": [
           {
             "id": "5",
-            "name": "US GDP (Q-o-Q)",
-            "description": "Second estimate of Q3 US economic growth (annualised); a key read on economic strength ahead of the Fed.",
+            "name": "US Fed Interest Rate Decision",
+            "description": "FOMC sets the federal funds rate with new projections; the week's main driver for global markets.",
             "actual": "",
-            "consensus": "3.5%",
-            "previous": "3.4%"
+            "consensus": "4.25%",
+            "previous": "4.00%"
           },
           {
             "id": "6",
-            "name": "US Initial Jobless Claims",
-            "description": "Weekly count of new US unemployment filings, released early for Thanksgiving; a timely labour-market gauge.",
+            "name": "China CPI (Y-o-Y)",
+            "description": "Measures annual change in Chinese consumer prices; signals domestic demand strength and room for PBoC easing.",
             "actual": "",
-            "consensus": "",
-            "previous": "203K"
+            "consensus": "0.5%",
+            "previous": "0.7%"
           }
         ]
       },
       {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "events": [
           {
             "id": "7",
-            "name": "Japan Tokyo Core CPI (Y-o-Y)",
-            "description": "Tokyo consumer prices excluding fresh food; a leading indicator of national inflation and BoJ policy.",
+            "name": "US CPI (M-o-M)",
+            "description": "Monthly change in US consumer prices; arrives a day after the Fed and shapes the 2027 rate path.",
             "actual": "",
             "consensus": "",
-            "previous": "2.6%"
+            "previous": "0.4%"
           },
           {
             "id": "8",
-            "name": "ECB Monetary Policy Meeting Accounts",
-            "description": "Minutes of the ECB's October meeting; reveal policymakers' views on inflation risks and future rate moves.",
+            "name": "US Initial Jobless Claims",
+            "description": "Weekly count of new US unemployment filings; a timely read on labour-market health after record lows.",
             "actual": "",
             "consensus": "",
-            "previous": ""
+            "previous": "181K"
           }
         ]
       },
       {
-        "date": "2026-11-27",
+        "date": "2026-12-11",
         "events": [
           {
             "id": "9",
-            "name": "China Industrial Profits (Y-o-Y)",
-            "description": "Annual change in profits at major Chinese industrial firms; a gauge of corporate health and demand.",
+            "name": "UK GDP (M-o-M)",
+            "description": "Monthly estimate of UK economic output for October; an early read on Q4 momentum for the BoE.",
             "actual": "",
             "consensus": "",
-            "previous": "14.4%"
+            "previous": ""
           },
           {
             "id": "10",
-            "name": "France CPI (Y-o-Y)",
-            "description": "Preliminary annual change in French consumer prices; an early signal for Eurozone inflation and ECB policy.",
+            "name": "UK Industrial Production (M-o-M)",
+            "description": "Measures monthly change in UK factory, mining and utilities output; indicates industrial-sector strength for the BoE.",
             "actual": "",
             "consensus": "",
-            "previous": "3.4%"
+            "previous": ""
           }
         ]
       }
