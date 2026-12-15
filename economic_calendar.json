@@ -1,110 +1,110 @@
 [
   {
-    "week": 48,
-    "weekTitle": "Week of December 7-11, 2026",
+    "week": 49,
+    "weekTitle": "Week of December 14-18, 2026",
     "days": [
       {
-        "date": "2026-12-07",
+        "date": "2026-12-14",
         "events": [
           {
             "id": "1",
-            "name": "Eurozone GDP (Q-o-Q)",
-            "description": "Revised Q3 estimate of Eurozone economic growth; a core input for the ECB's December policy outlook.",
+            "name": "Japan Tankan Large Manufacturers Index",
+            "description": "BoJ's quarterly survey of big manufacturers' business conditions; a key input ahead of this week's BoJ decision.",
             "actual": "",
-            "consensus": "0.4%",
-            "previous": "0.4%"
+            "consensus": "26",
+            "previous": "24"
           },
           {
             "id": "2",
-            "name": "Germany Factory Orders (M-o-M)",
-            "description": "Tracks new orders received by German manufacturers; a leading signal for Europe's largest industrial economy.",
+            "name": "Canada CPI (Y-o-Y)",
+            "description": "Measures annual change in Canadian consumer prices; shapes Bank of Canada rate expectations and CAD direction.",
             "actual": "",
-            "consensus": "1.1%",
-            "previous": "4.4%"
+            "consensus": "",
+            "previous": "3.1%"
           }
         ]
       },
       {
-        "date": "2026-12-08",
+        "date": "2026-12-15",
         "events": [
           {
             "id": "3",
-            "name": "Japan GDP (Q-o-Q)",
-            "description": "Revised Q3 estimate of Japan's economic output; shapes expectations for the BoJ's December policy meeting.",
+            "name": "China Industrial Production (Y-o-Y)",
+            "description": "Tracks annual growth in Chinese factory, mining and utility output; a gauge of China's economic momentum.",
             "actual": "",
-            "consensus": "",
-            "previous": "0.0%"
+            "consensus": "4.9%",
+            "previous": "4.8%"
           },
           {
             "id": "4",
-            "name": "China Trade Balance",
-            "description": "Difference between China's exports and imports; a key gauge of global demand and Chinese growth momentum.",
+            "name": "US PPI (M-o-M)",
+            "description": "Measures monthly change in US producer prices; a leading signal for consumer inflation and Fed policy.",
             "actual": "",
-            "consensus": "",
-            "previous": "$105.28B"
+            "consensus": "-0.2%",
+            "previous": "0.3%"
           }
         ]
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-16",
         "events": [
           {
             "id": "5",
-            "name": "US Fed Interest Rate Decision",
-            "description": "FOMC sets the federal funds rate with new projections; the week's main driver for global markets.",
+            "name": "UK CPI (Y-o-Y)",
+            "description": "Measures annual UK consumer price inflation; the final key data point before Thursday's BoE decision.",
             "actual": "",
-            "consensus": "4.25%",
-            "previous": "4.00%"
+            "consensus": "3.9%",
+            "previous": "3.6%"
           },
           {
             "id": "6",
-            "name": "China CPI (Y-o-Y)",
-            "description": "Measures annual change in Chinese consumer prices; signals domestic demand strength and room for PBoC easing.",
+            "name": "US Retail Sales (M-o-M)",
+            "description": "Tracks monthly change in US retail spending; a key read on consumer demand heading into the holidays.",
             "actual": "",
-            "consensus": "0.5%",
-            "previous": "0.7%"
+            "consensus": "0.1%",
+            "previous": "0.2%"
           }
         ]
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-12-17",
         "events": [
           {
             "id": "7",
-            "name": "US CPI (M-o-M)",
-            "description": "Monthly change in US consumer prices; arrives a day after the Fed and shapes the 2027 rate path.",
+            "name": "ECB Interest Rate Decision",
+            "description": "ECB sets the Eurozone deposit rate; markets expect a hike, with 2027 guidance driving the euro.",
             "actual": "",
-            "consensus": "",
-            "previous": "0.4%"
+            "consensus": "2.75%",
+            "previous": "2.50%"
           },
           {
             "id": "8",
-            "name": "US Initial Jobless Claims",
-            "description": "Weekly count of new US unemployment filings; a timely read on labour-market health after record lows.",
+            "name": "BoE Interest Rate Decision",
+            "description": "BoE sets UK Bank Rate; economists are split on a hike, making this a major GBP risk event.",
             "actual": "",
             "consensus": "",
-            "previous": "181K"
+            "previous": "4.00%"
           }
         ]
       },
       {
-        "date": "2026-12-11",
+        "date": "2026-12-18",
         "events": [
           {
             "id": "9",
-            "name": "UK GDP (M-o-M)",
-            "description": "Monthly estimate of UK economic output for October; an early read on Q4 momentum for the BoE.",
+            "name": "BoJ Interest Rate Decision",
+            "description": "BoJ sets Japan's short-term policy rate; a widely expected hike puts focus on Ueda's guidance and the yen.",
             "actual": "",
-            "consensus": "",
-            "previous": ""
+            "consensus": "1.50%",
+            "previous": "1.25%"
           },
           {
             "id": "10",
-            "name": "UK Industrial Production (M-o-M)",
-            "description": "Measures monthly change in UK factory, mining and utilities output; indicates industrial-sector strength for the BoE.",
+            "name": "UK Retail Sales (M-o-M)",
+            "description": "Measures monthly change in UK retail sales volumes; a key indicator of household spending and consumer health.",
             "actual": "",
             "consensus": "",
-            "previous": ""
+            "previous": "0.7%"
           }
         ]
       }
