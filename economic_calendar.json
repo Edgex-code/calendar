@@ -1,41 +1,41 @@
 [
   {
-    "week": 50,
-    "weekTitle": "Week of December 21-25, 2026",
+    "week": 51,
+    "weekTitle": "Week of December 28-January 1, 2027",
     "days": [
       {
-        "date": "2026-12-21",
+        "date": "2026-12-28",
         "events": [
-          { "id": "1", "name": "China 1-Year Loan Prime Rate", "description": "PBoC's benchmark lending rate for new loans; signals Beijing's monetary easing stance and credit conditions.", "actual": "", "consensus": "3.00%", "previous": "3.00%" },
-          { "id": "2", "name": "Eurozone Consumer Confidence (Flash)", "description": "Early survey of euro-area household sentiment; a leading indicator for consumer spending and ECB outlook.", "actual": "", "consensus": "-17.0", "previous": "-16.9" }
+          { "id": "1", "name": "Japan Industrial Production (M-o-M)", "description": "Preliminary monthly change in Japanese factory and mining output; gauges manufacturing momentum after the BoJ's December rate hike.", "actual": "", "consensus": "1.3%", "previous": "-1.4%" },
+          { "id": "2", "name": "US Goods Trade Balance", "description": "Advance estimate of the gap between US goods exports and imports; feeds directly into Q4 GDP growth estimates.", "actual": "", "consensus": "-145.7B", "previous": "-150.3B" }
         ]
       },
       {
-        "date": "2026-12-22",
+        "date": "2026-12-29",
         "events": [
-          { "id": "3", "name": "UK GDP (Q-o-Q)", "description": "Final estimate of quarterly UK economic growth; shapes BoE policy expectations and sterling direction.", "actual": "", "consensus": "0.7%", "previous": "0.5%" },
-          { "id": "4", "name": "Australia RBA Meeting Minutes", "description": "Detailed record of the RBA's December policy discussion; offers clues on the future path of Australian rates.", "actual": "", "consensus": "", "previous": "" }
+          { "id": "3", "name": "US S&P/Case-Shiller 20-City Home Price Index (Y-o-Y)", "description": "Annual change in home prices across 20 major US cities; signals housing market health and household wealth trends.", "actual": "", "consensus": "2.4%", "previous": "2.6%" },
+          { "id": "4", "name": "US FHFA House Price Index", "description": "Tracks prices of US single-family homes with conforming mortgages; a broad gauge of housing demand and shelter inflation.", "actual": "", "consensus": "", "previous": "444.4" }
         ]
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-30",
         "events": [
-          { "id": "5", "name": "US GDP (Q-o-Q)", "description": "Third estimate of annualised US Q3 growth; confirms economic momentum and influences Fed and dollar expectations.", "actual": "", "consensus": "4.3%", "previous": "4.3%" },
-          { "id": "6", "name": "US Core PCE Price Index (M-o-M)", "description": "Fed's preferred inflation gauge excluding food and energy; key driver of rate-hike expectations into 2027.", "actual": "", "consensus": "0.2%", "previous": "0.3%" }
+          { "id": "5", "name": "US FOMC Meeting Minutes", "description": "Detailed record of the Fed's December 8-9 policy meeting; offers clues on the interest rate path into 2027.", "actual": "", "consensus": "", "previous": "" },
+          { "id": "6", "name": "Spain CPI (Y-o-Y) (Flash)", "description": "Early estimate of annual Spanish consumer inflation; a leading signal for Eurozone price pressures and the ECB policy outlook.", "actual": "", "consensus": "", "previous": "4.0%" }
         ]
       },
       {
-        "date": "2026-12-24",
+        "date": "2026-12-31",
         "events": [
-          { "id": "7", "name": "US Initial Jobless Claims", "description": "Weekly count of new US unemployment benefit filings; a timely read on labour market health.", "actual": "", "consensus": "", "previous": "181K" },
-          { "id": "8", "name": "Japan Leading Economic Index", "description": "Composite of forward-looking Japanese indicators; signals turning points in the business cycle ahead of the BoJ.", "actual": "", "consensus": "117.3", "previous": "117.3" }
+          { "id": "7", "name": "China Manufacturing PMI", "description": "Official NBS survey of factory activity, where 50 separates expansion from contraction; a key gauge of Chinese growth momentum.", "actual": "", "consensus": "", "previous": "49.4" },
+          { "id": "8", "name": "US Initial Jobless Claims", "description": "Weekly count of new US unemployment benefit filings; a timely read on labour market health and Fed policy.", "actual": "", "consensus": "189K", "previous": "181K" }
         ]
       },
       {
-        "date": "2026-12-25",
+        "date": "2027-01-01",
         "events": [
-          { "id": "9", "name": "Japan Tokyo Core CPI (Y-o-Y)", "description": "Annual change in Tokyo consumer prices excluding fresh food; leading indicator of national inflation and BoJ policy.", "actual": "", "consensus": "3.2%", "previous": "" },
-          { "id": "10", "name": "Japan Unemployment Rate", "description": "Share of Japan's labour force without work; gauges labour tightness supporting wage growth and BoJ normalisation.", "actual": "", "consensus": "", "previous": "2.4%" }
+          { "id": "9", "name": "South Korea Exports (Y-o-Y)", "description": "Annual change in South Korean goods exports; an early bellwether for global trade, technology and semiconductor demand.", "actual": "", "consensus": "", "previous": "100.3%" },
+          { "id": "10", "name": "South Korea Trade Balance", "description": "Monthly difference between South Korean exports and imports; indicates external demand strength and support for the Korean won.", "actual": "", "consensus": "", "previous": "48.61B" }
         ]
       }
     ]
